@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* ده الجزء المسؤول عن ألوان الموقع */
+:root {
+  /* خلفية الصفحة: خليناها بيضاء ناصعة */
+  --background: #ffffff;
+  
+  /* لون الكلام: خليناه أسود غامق جداً عشان يظهر */
+  --foreground: #111827; 
+}
+
+/* هنا بنقول للموقع: "بالقوة" خلى أي نص لونه أسود */
+body {
+  background-color: white !important;
+  color: black !important;
+}
+
+/* عشان العناوين تكون واضحة ومميزة بلون أزرق */
+h1, h2, h3 {
+  color: #0a1b52 !important; /* لون أزرق ملكي داكن */
+  font-weight: bold;         /* خلى الخط عريض */
+}
+
+/* الأزرار: عشان الطالب يشوفها بوضوح */
+button, .button-style {
+  background-color: #2563eb; /* أزرق واضح */
+  color: white !important;   /* كلام أبيض جوه الزرار */
+  padding: 10px 20px;
+  border-radius: 8px;
+}
